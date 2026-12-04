@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panduan Kommo untuk Tim Sales IPB Press</title>
+<meta name="theme-color" content="#000058">
+<style>
+:root{--brand:#000058;--gold:#d9a82b;--bg:#f6f6fa;--card:#fff;--ink:#14143a;--muted:#55557a;--line:#dcdce8;--accent:#000058;--soft:#e8e8f6;--warn:#fff4d6}
+@media(prefers-color-scheme:dark){:root{--bg:#0a0a2a;--card:#12123f;--ink:#ececff;--muted:#a8a8d0;--line:#2a2a62;--accent:#a9aeff;--soft:#1b1b52;--warn:#3a3016}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 "Segoe UI",system-ui,sans-serif}
+h1,h2,h3,.brand{font-family:Georgia,"Times New Roman",serif}
+a{color:var(--accent)}
+header{background:var(--brand);color:#fff;padding:28px 20px 34px;border-bottom:5px solid var(--gold)}
+.brand{font-size:1.05rem;letter-spacing:.02em;margin-bottom:22px;display:flex;align-items:baseline;gap:10px}
+.brand b{font-size:1.5rem}
+.brand span{opacity:.75;font-size:.9rem}
+.wrap{max-width:900px;margin:0 auto}
+h1{margin:0 0 8px;font-size:2rem;line-height:1.2}
+header p{margin:0;max-width:60ch;opacity:.92}
+header a{color:#fff}
+nav{position:sticky;top:0;z-index:5;background:var(--card);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;gap:4px;overflow-x:auto;padding:8px 20px}
+nav a{white-space:nowrap;text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:6px;font-size:.92rem}
+nav a:hover,nav a:focus-visible{background:var(--soft);outline:none;box-shadow:inset 0 -3px var(--gold)}
+main{padding:12px 20px 60px}
+section{margin-top:36px}
+h2{font-size:1.45rem;margin:0 0 12px}
+h3{font-size:1.08rem;margin:0 0 6px}
+p{margin:0 0 12px;max-width:72ch}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:14px}
+.card{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--brand);border-radius:8px;padding:16px}
+.sales .card{border-top-color:var(--gold)}
+h2{padding-bottom:6px;border-bottom:2px solid var(--gold);display:inline-block}
+.card p{margin:0;color:var(--muted);font-size:.95rem}
+.tag{display:inline-block;font-size:.78rem;background:var(--soft);color:var(--accent);padding:1px 8px;border-radius:99px;margin-bottom:6px}
+.note{background:var(--warn);border-left:4px solid var(--gold);padding:12px 16px;border-radius:6px;margin:14px 0}
+.steps{counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{counter-increment:s;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:14px 16px 14px 56px;margin-bottom:10px;position:relative}
+.steps li::before{content:counter(s);position:absolute;left:14px;top:14px;width:30px;height:30px;border-radius:50%;background:var(--brand);color:#fff;box-shadow:0 0 0 2px var(--gold);display:grid;place-items:center;font-weight:700}
+.steps b{display:block}
+.steps span{color:var(--muted);font-size:.95rem}
+.flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin:10px 0}
+.flow div{background:var(--soft);padding:8px 12px;border-radius:8px;font-size:.92rem}
+.flow i{color:var(--muted);font-style:normal}
+dl{margin:0}
+dt{font-weight:700;margin-top:12px}
+dd{margin:2px 0 0;color:var(--muted)}
+details{background:var(--card);border:1px solid var(--line);border-radius:10px;margin-bottom:10px}
+summary{cursor:pointer;padding:13px 16px;font-weight:600;list-style:none;display:flex;justify-content:space-between;gap:10px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";color:var(--accent);font-weight:700}
+details[open] summary::after{content:"–"}
+summary:focus-visible{outline:2px solid var(--accent);border-radius:10px}
+details ul{margin:0;padding:0 16px 14px;list-style:none}
+details li{padding:7px 0;border-top:1px solid var(--line)}
+details li small{display:block;color:var(--muted)}
+.search{width:100%;padding:11px 14px;border:1px solid var(--line);border-radius:8px;background:var(--card);color:var(--ink);font:inherit;margin-bottom:14px}
+.hide{display:none}
+.check li{margin-bottom:6px}
+footer{border-top:1px solid var(--line);padding:20px;color:var(--muted);font-size:.9rem;text-align:center}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<div class="brand"><b>IPB Press</b><span>Divisi Sales</span></div>
+<h1>Panduan Kommo untuk Tim Sales</h1>
+<p>Ringkasan dan penjelasan Pusat Bantuan Kommo (CRM berbasis chat) dalam Bahasa Indonesia, disusun untuk Divisi Sales IPB Press. Sumber asli: <a href="https://support.kommo.com/docs">support.kommo.com/docs</a>. Dokumentasi resminya sendiri tersedia dalam bahasa Inggris (dan beberapa bahasa lain, termasuk Bahasa Indonesia lewat pilihan bahasa di situs).</p>
+</div></header>
+
+<nav><div class="wrap">
+<a href="#apa">Apa itu Kommo?</a>
+<a href="#sales">Untuk sales buku</a>
+<a href="#konsep">Konsep inti</a>
+<a href="#alur">Contoh alur</a>
+<a href="#mulai">Checklist awal</a>
+<a href="#peta">Peta dokumentasi</a>
+<a href="#istilah">Istilah</a>
+</div></nav>
+
+<main class="wrap">
+
+<section id="apa">
+<h2>Apa itu Kommo?</h2>
+<p>Kommo adalah CRM berbasis aplikasi pesan (messenger). Tujuannya mengubah percakapan dengan pelanggan menjadi penjualan. Semua dirancang mengikuti cara kerja tim sales: chat, tindak lanjut, dan transaksi yang bergerak maju.</p>
+<p>Halaman yang Anda berikan (<em>Getting started</em>) adalah pintu masuk dokumentasi. Isinya daftar 8 sub-kategori untuk memulai:</p>
+<div class="grid">
+<div class="card"><span class="tag">9 artikel</span><h3>Start here</h3><p>Titik awal: pengenalan, checklist, antarmuka, cara login, dan webinar belajar.</p></div>
+<div class="card"><span class="tag">4 artikel</span><h3>Set up your workspace</h3><p>Merencanakan dan menyiapkan ruang kerja: pipeline pertama, data yang disimpan, persiapan peluncuran.</p></div>
+<div class="card"><span class="tag">1 artikel</span><h3>Bring in your leads</h3><p>Menghubungkan kanal pertama (misalnya WhatsApp) agar pesan pelanggan masuk ke satu inbox.</p></div>
+<div class="card"><span class="tag">1 artikel</span><h3>Test your workflow</h3><p>Membuat lead pertama untuk menguji alur kerja sebelum dipakai sungguhan.</p></div>
+<div class="card"><span class="tag">1 artikel</span><h3>Start working as a team</h3><p>Mengundang rekan tim ke workspace.</p></div>
+<div class="card"><span class="tag">8 artikel</span><h3>Guides by business goal</h3><p>Panduan berdasarkan tujuan bisnis: kelola pesan, tangkap lead dari website, otomatisasi, booking, laporan performa.</p></div>
+<div class="card"><span class="tag">3 artikel</span><h3>Kommo partners</h3><p>Program mitra, cara mempekerjakan ahli Kommo bersertifikat, dan cara menjadi mitra.</p></div>
+<div class="card"><span class="tag">3 sub-kategori</span><h3>Kommo mobile app</h3><p>Aplikasi seluler iOS/Android: instalasi, pipeline, notifikasi, dan FAQ.</p></div>
+</div>
+</section>
+
+<section id="sales" class="sales">
+<h2>Penerapan untuk sales buku IPB Press</h2>
+<p>Pembelian buku IPB Press dapat dilakukan lewat WhatsApp, email, atau web ipbpress.com. Ketiganya adalah kanal yang didukung Kommo, sehingga semua pertanyaan dan pesanan bisa terkumpul di satu inbox. Berikut contoh pemetaan fitur Kommo ke pekerjaan tim sales. <b>Ini usulan awal</b>, silakan sesuaikan dengan proses sebenarnya.</p>
+<div class="grid">
+<div class="card"><h3>Kanal masuk</h3><p>Hubungkan WhatsApp Business untuk pertanyaan dan pesanan buku, mailbox untuk email pemesanan, dan webform atau tombol chat di website untuk permintaan dari web.</p></div>
+<div class="card"><h3>Contoh tahap pipeline</h3><p>Pertanyaan masuk → Stok &amp; harga dikonfirmasi → Penawaran/invoice terkirim → Menunggu pembayaran → Pengiriman → Selesai (menang) / Batal (kalah).</p></div>
+<div class="card"><h3>Kontak &amp; perusahaan</h3><p>Simpan pembeli individu sebagai kontak, dan perpustakaan, toko buku, atau instansi sebagai perusahaan. Pembeli yang kembali memesan tetap punya riwayat lengkap.</p></div>
+<div class="card"><h3>Katalog &amp; produk</h3><p>Fitur katalog produk dapat dipakai untuk mendaftar judul buku dan harga, lalu menautkannya ke lead untuk melihat total pesanan.</p></div>
+<div class="card"><h3>Tugas &amp; tindak lanjut</h3><p>Buat tugas otomatis, misalnya mengingatkan penagihan atau konfirmasi resi saat lead masuk tahap tertentu.</p></div>
+<div class="card"><h3>Otomatisasi &amp; laporan</h3><p>Salesbot atau AI agent menjawab pertanyaan umum di luar jam kerja. Laporan menang/kalah dan performa tim membantu memantau penjualan.</p></div>
+</div>
+<div class="note">Cek batas paket (jumlah lead, fitur AI, WhatsApp) di halaman <a href="https://support.kommo.com/docs/plans-limits">Plan limits</a> sebelum menentukan paket yang dipakai.</div>
+</section>
+
+<section id="konsep">
+<h2>Konsep inti: bagaimana Kommo bekerja</h2>
+<p>Dari artikel <a href="https://support.kommo.com/docs/kommo-basics">How Kommo works</a>. Kommo membantu Anda menangkap pesan masuk, mengaturnya menjadi lead, berkomunikasi dari satu tempat, mengotomatiskan pekerjaan rutin, dan melacak hasil.</p>
+<dl>
+<dt>Lead (peluang penjualan)</dt>
+<dd>Satu calon transaksi dengan pelanggan, dari kontak pertama sampai menang (won) atau kalah (lost). Kartu lead menyimpan semua pesan, tugas, catatan, file, kontak/perusahaan terkait, nilai transaksi, dan tahap saat ini. Chat, formulir, atau panggilan masuk bisa otomatis membuat lead baru.</dd>
+<dt>Pipeline dan tahap (stage)</dt>
+<dd>Pipeline adalah papan visual yang menggambarkan proses penjualan, misalnya: pertanyaan baru, terkualifikasi, negosiasi, pembayaran, menang/kalah. Anda bisa membuat banyak pipeline, mengganti nama dan urutan tahap, memindahkan lead dengan drag and drop, dan memicu otomatisasi saat lead pindah tahap.</dd>
+<dt>Kontak dan perusahaan</dt>
+<dd>Kontak adalah individu; perusahaan adalah bisnis tempat kontak bekerja. Satu kontak bisa punya banyak lead dari waktu ke waktu, sehingga riwayat percakapan tetap lengkap.</dd>
+<dt>Kanal (channel)</dt>
+<dd>WhatsApp, Instagram, Facebook Messenger, Telegram, email, formulir web, dan live chat. Semua pesan masuk ke satu inbox dan terhubung ke lead.</dd>
+<dt>Salesbot</dt>
+<dd>Otomatisasi di dalam percakapan: menyapa lead baru, mengajukan pertanyaan kualifikasi, mengirim pengingat, menugaskan lead ke sales yang tepat, memperbarui kolom, atau memindahkan tahap. Berjalan 24 jam.</dd>
+<dt>Kommo AI</dt>
+<dd>Menyarankan balasan, merangkum percakapan, membantu mengisi kolom lead, dan menjalankan AI agent yang membalas pelanggan secara otomatis berdasarkan riwayat chat dan sumber pengetahuan bisnis Anda.</dd>
+<dt>Tugas dan pengingat</dt>
+<dd>Langkah berikutnya, seperti menelepon lead atau menyiapkan penawaran. Bisa dibuat manual atau otomatis; tugas yang terlambat ditandai.</dd>
+<dt>Otomatisasi dan integrasi</dt>
+<dd>Trigger berbasis aksi lead, integrasi dengan iklan, formulir, kalender, serta API dan platform no-code seperti Zapier.</dd>
+</dl>
+</section>
+
+<section id="alur">
+<h2>Contoh alur dari awal sampai akhir</h2>
+<div class="flow">
+<div>Pelanggan chat via WhatsApp</div><i>→</i><div>Kommo membuat lead di pipeline</div><i>→</i><div>Salesbot menyapa &amp; bertanya</div><i>→</i><div>Tugas dibuat untuk sales</div><i>→</i><div>Sales melanjutkan &amp; memindahkan lead</div><i>→</i><div>Kommo AI mempercepat balasan &amp; ringkasan</div>
+</div>
+<p>Semuanya terjadi di satu tempat, tanpa lead yang hilang.</p>
+</section>
+
+<section id="mulai">
+<h2>Checklist awal: 7 langkah dari workspace kosong</h2>
+<p>Dari artikel <a href="https://support.kommo.com/docs/start-using-kommo">Start using Kommo: setup checklist</a>.</p>
+<div class="note"><b>Yang perlu disiapkan:</b> paket Kommo apa pun (Base, Advanced, Pro, Enterprise, atau trial 14 hari), akses admin untuk pengaturan workspace, integrasi, dan pengguna, serta pemahaman dasar bagaimana bisnis Anda menerima pertanyaan baru. <b>Tidak perlu</b> mengatur semua fitur sekaligus: mulai dari satu sumber lead dan satu alur sederhana.</div>
+<ol class="steps">
+<li><b>Pahami alur dasar</b><span>Pelajari bagaimana lead, pipeline, kanal, tugas, dan otomatisasi saling terhubung. Selesai bila Anda tahu di mana pertanyaan baru muncul, bagaimana menjadi lead, dan bagaimana bergerak di proses penjualan.</span></li>
+<li><b>Pilih titik awal</b><span>Sesuaikan dengan cara bisnis Anda menerima klien: kanal pesan, email, formulir website, sumber iklan, impor spreadsheet, atau lead manual. Pilih satu cara utama.</span></li>
+<li><b>Siapkan pipeline sederhana</b><span>Mulai dari beberapa tahap jelas, misalnya Pertanyaan baru → Dihubungi → Penawaran terkirim → Keputusan. Bisa memakai pipeline bawaan, template, atau kustom.</span></li>
+<li><b>Masukkan lead pertama</b><span>Pesan: hubungkan kanal pertama. Database lama: impor data. Manual: buat lead pertama. Selesai bila lead uji muncul di pipeline dan tahap yang benar.</span></li>
+<li><b>Proses lead dari awal sampai selesai</b><span>Cek/tambah detail kontak, kirim balasan atau catatan, buat tugas tindak lanjut, pindahkan ke tahap berikutnya, lalu tandai menang atau kalah.</span></li>
+<li><b>Undang rekan tim</b><span>Beri setiap orang akses hanya ke bagian dan data yang mereka perlukan.</span></li>
+<li><b>Tambahkan satu otomatisasi berguna</b><span>Misalnya membuat tugas tindak lanjut saat lead masuk tahap tertentu, atau menugaskan lead baru ke rekan yang tepat. Uji dengan lead contoh.</span></li>
+</ol>
+<h3>Workspace siap bila:</h3>
+<ul class="check">
+<li>Pipeline mencerminkan proses penjualan nyata Anda</li>
+<li>Minimal satu sumber lead berfungsi dengan benar</li>
+<li>Lead uji dapat dibuat atau diterima</li>
+<li>Tim dapat menghubungi lead dan mencatat tindakan berikutnya</li>
+<li>Lead dapat bergerak di pipeline dan ditutup dengan benar</li>
+<li>Rekan yang tepat dapat mengakses pekerjaannya</li>
+</ul>
+</section>
+
+<section id="peta">
+<h2>Peta dokumentasi lengkap</h2>
+<p>Dokumentasi Kommo sangat luas. Berikut kategori utamanya dengan penjelasan singkat. Klik judul untuk membuka, atau cari kata kunci. Tautan membuka artikel asli (bahasa Inggris atau sesuai pilihan bahasa Anda).</p>
+<input class="search" id="q" type="search" placeholder="Cari topik, mis. WhatsApp, pipeline, harga, AI…" aria-label="Cari topik">
+<div id="list">
+
+<details><summary>Mulai &amp; antarmuka</summary><ul>
+<li><a href="https://support.kommo.com/docs/getting-started-overview">Getting started with Kommo</a><small>Panduan cepat: menyiapkan workspace, mengundang tim, mengelola lead di satu tempat.</small></li>
+<li><a href="https://support.kommo.com/docs/kommo-interface">Explore and customize the Kommo interface</a><small>Menavigasi dan menyesuaikan antarmuka agar kerja lebih cepat.</small></li>
+<li><a href="https://support.kommo.com/docs/choose-your-setup-path">Choose the best setup path</a><small>Memilih cara memulai sesuai cara bisnis menerima lead.</small></li>
+<li><a href="https://support.kommo.com/docs/new-left-menu">Meet Kommo's new left menu</a><small>Menu kiri baru untuk navigasi lebih mudah.</small></li>
+<li><a href="https://support.kommo.com/docs/workshops">Live webinars and workshops</a><small>Sesi langsung untuk mempelajari fitur dan menghindari kesalahan setup.</small></li>
+<li><a href="https://support.kommo.com/docs/login-kommo">Login</a> dan <a href="https://support.kommo.com/docs/logout-kommo">Logout</a><small>Cara masuk/keluar, termasuk verifikasi dua langkah dan aturan penghapusan akun.</small></li>
+</ul></details>
+
+<details><summary>Menyiapkan workspace</summary><ul>
+<li><a href="https://support.kommo.com/docs/kommo-setup">Plan your Kommo setup</a><small>Petakan proses penjualan sebelum mengonfigurasi.</small></li>
+<li><a href="https://support.kommo.com/docs/set-up-your-first-sales-pipeline">Set up your first sales pipeline</a><small>Pipeline sederhana yang menunjukkan langkah berikutnya tiap lead.</small></li>
+<li><a href="https://support.kommo.com/docs/choose-what-information-to-store">Choose what information to store</a><small>Mengatur informasi di lead, kontak, dan perusahaan.</small></li>
+<li><a href="https://support.kommo.com/docs/prepare-workspace-for-launch">Prepare your workspace for launch</a><small>Uji setup sebelum tim memakai lead sungguhan.</small></li>
+</ul></details>
+
+<details><summary>Panduan berdasarkan tujuan bisnis</summary><ul>
+<li><a href="https://support.kommo.com/docs/manage-client-messages-in-kommo">Manage client messages</a><small>Mengelola banyak pesan dari berbagai messenger, membagi kepemilikan, otomatisasi balasan rutin.</small></li>
+<li><a href="https://support.kommo.com/docs/capture-leads-from-your-website">Capture leads from your website</a><small>Menangkap lead dari website.</small></li>
+<li><a href="https://support.kommo.com/docs/manage-leads">Manage leads</a><small>Menghubungkan kampanye TikTok, Meta, Google Ads, LinkedIn; merutekan lead dan mengukur ROI.</small></li>
+<li><a href="https://support.kommo.com/docs/set-up-kommo-for-a-sales-team">Set up Kommo for a sales team</a><small>Pipeline, kepemilikan lead, izin, serah terima, tindak lanjut, otomatisasi, dan pengujian.</small></li>
+<li><a href="https://support.kommo.com/docs/automate-repetitive-sales-work">Automate repetitive sales work</a><small>Mengotomatiskan tugas, pengelolaan lead, dan komunikasi.</small></li>
+<li><a href="https://support.kommo.com/docs/manage-appointments-and-bookings">Bookings</a><small>Mengatur janji temu, tautan booking, dan pengingat otomatis.</small></li>
+<li><a href="https://support.kommo.com/docs/track-your-sales-performance">Review team sales performance</a><small>Dasbor dan laporan untuk menemukan hambatan penjualan.</small></li>
+<li><a href="https://support.kommo.com/docs/automation-directions">Build your automation plan</a><small>Dari otomatisasi internal sederhana hingga bot, AI, broadcast, dan alur lintas sistem.</small></li>
+</ul></details>
+
+<details><summary>Fitur inti CRM: pipeline, lead, tugas, produk</summary><ul>
+<li><a href="https://support.kommo.com/docs/pipelines-overview">Pipelines overview</a><small>Pipeline menyusun proses penjualan, menangani lead, dan mengotomatiskan aksi rutin.</small></li>
+<li><a href="https://support.kommo.com/docs/create-manage-pipelines">Create and manage pipelines</a> / <a href="https://support.kommo.com/docs/add-rename-stages">Add or rename stages</a><small>Membuat pipeline dan menambah atau mengganti nama tahap.</small></li>
+<li><a href="https://support.kommo.com/docs/lead-profiles">Leads, contacts &amp; companies</a><small>Membangun database klien: lead, kontak, perusahaan, kolom kustom, tag, daftar.</small></li>
+<li><a href="https://support.kommo.com/docs/import-data-into-kommo">Import or export data</a><small>Impor/ekspor data, kontrol duplikat, dan penggabungan duplikat.</small></li>
+<li><a href="https://support.kommo.com/docs/filter-search">Filter and search</a><small>Filter dan pencarian lead, kontak, perusahaan.</small></li>
+<li><a href="https://support.kommo.com/docs/tasks-calendar-overview">Tasks &amp; calendar</a><small>Tugas dan kalender untuk mengatur waktu dan alur kerja.</small></li>
+<li><a href="https://support.kommo.com/docs/bookings-overview">Bookings overview</a><small>Jadwal, jenis janji temu, halaman booking, tautan booking, dan AI agent untuk booking.</small></li>
+<li><a href="https://support.kommo.com/docs/product-catalogs-overview">Product catalogs</a><small>Katalog produk, menautkan produk ke lead, dan pesanan e-commerce.</small></li>
+</ul></details>
+
+<details><summary>Komunikasi: inbox, tim chat, email</summary><ul>
+<li><a href="https://support.kommo.com/docs/chat-inbox-overview">Chat inbox overview</a><small>Membalas lebih cepat, tetap dalam konteks, dan berkolaborasi dengan tim.</small></li>
+<li><a href="https://support.kommo.com/docs/team-chat-overview">Team chat overview</a><small>Berkoordinasi dengan rekan dan menghubungi Support tanpa keluar dari workspace.</small></li>
+<li><a href="https://support.kommo.com/docs/create-and-use-chat-templates">Chat templates</a><small>Membuat dan memakai template chat.</small></li>
+<li><a href="https://support.kommo.com/docs/mail-overview">Mail overview</a><small>Inbox email, template, otomatisasi; juga <a href="https://support.kommo.com/docs/dynamic-fields">placeholder</a> untuk personalisasi pesan.</small></li>
+<li><a href="https://support.kommo.com/docs/connect-and-manage-mailboxes">Connect mailboxes</a><small>Menghubungkan akun email ke Kommo.</small></li>
+</ul></details>
+
+<details><summary>Analitik &amp; laporan</summary><ul>
+<li><a href="https://support.kommo.com/docs/manage-stats-in-kommo">Analytics and reports overview</a><small>Memahami performa, tren, dan hasil tim.</small></li>
+<li><a href="https://support.kommo.com/docs/win-loss-statistics">Win-Loss</a>, <a href="https://support.kommo.com/docs/consolidated-statistics">Consolidated</a>, <a href="https://support.kommo.com/docs/team-performance">Team performance</a><small>Laporan menang/kalah, ringkasan pipeline, dan aktivitas tim.</small></li>
+<li><a href="https://support.kommo.com/docs/lead-scoring">Lead scoring</a><small>Memberi skor agar tim fokus pada lead paling menjanjikan.</small></li>
+<li><a href="https://support.kommo.com/docs/use-net-promoter-score-nps-in-kommo">NPS</a><small>Mengukur kepuasan klien lewat bot NPS.</small></li>
+<li><a href="https://support.kommo.com/docs/roi-reports-overview">ROI reports</a><small>Melihat investasi mana yang benar-benar menghasilkan.</small></li>
+<li><a href="https://support.kommo.com/docs/whatsapp-health-overview">WhatsApp Health</a><small>Memantau status akun WhatsApp Business dan batas pesan.</small></li>
+</ul></details>
+
+<details><summary>Paket, langganan &amp; penagihan</summary><ul>
+<li><a href="https://support.kommo.com/docs/kommo-subscription-plans-overview">Compare Kommo plans</a><small>Perbedaan paket Base, Advanced, dan Enterprise (ada juga <a href="https://support.kommo.com/docs/pro-plan">paket Pro</a>).</small></li>
+<li><a href="https://support.kommo.com/docs/plans-limits">Plan limits</a><small>Batas untuk lead, alat AI, WhatsApp, dan akun Instagram.</small></li>
+<li><a href="https://support.kommo.com/docs/pro-test">Test Pro features</a><small>Uji coba gratis 14 hari untuk fitur Pro.</small></li>
+<li><a href="https://support.kommo.com/docs/upgrade-plan">Manage your subscription</a><small>Upgrade, downgrade, atau perpanjang langganan.</small></li>
+<li><a href="https://support.kommo.com/docs/payment-methods">Billing &amp; payments</a><small>Metode pembayaran, auto-renewal, faktur, dan perbaikan masalah pembayaran.</small></li>
+<li><a href="https://support.kommo.com/docs/add-ons-overview">Add-ons</a><small>Tambahan kredit AI dan pesan Chats API.</small></li>
+</ul></details>
+
+<details><summary>Akun, pengguna &amp; keamanan</summary><ul>
+<li><a href="https://support.kommo.com/docs/manage-account">Manage your account</a><small>Pengaturan pribadi, perusahaan, dan workspace.</small></li>
+<li><a href="https://support.kommo.com/docs/two-step-verification">Two-step verification</a> dan <a href="https://support.kommo.com/docs/set-up-and-use-passkeys-in-kommo">passkeys</a><small>Lapisan keamanan tambahan untuk login.</small></li>
+<li><a href="https://support.kommo.com/docs/user-lifecycle">Manage users and access</a><small>Mengelola pengguna, kursi (seat), grup, peran, dan izin.</small></li>
+<li><a href="https://support.kommo.com/docs/manage-ip-whitelist">IP whitelist</a> dan <a href="https://support.kommo.com/docs/country-based-access">akses berbasis negara</a><small>Membatasi siapa yang bisa masuk ke workspace.</small></li>
+<li><a href="https://support.kommo.com/docs/security-best-practices-in-kommo">Security best practices</a><small>Pengaturan dan pemeriksaan keamanan yang direkomendasikan.</small></li>
+<li><a href="https://support.kommo.com/docs/data-backup">Backup</a>, <a href="https://support.kommo.com/docs/data-export">ekspor data</a>, dan <a href="https://support.kommo.com/docs/delete-your-kommo-account-admins-only">hapus akun</a> (khusus admin)</li>
+</ul></details>
+
+<details><summary>Kanal pesan: WhatsApp, Instagram, Facebook, TikTok, dll.</summary><ul>
+<li><a href="https://support.kommo.com/docs/whatsapp-business-overview">WhatsApp Business overview</a><small>Chat, template, otomatisasi, broadcast, AI agent, katalog, panggilan, dan analitik.</small></li>
+<li><a href="https://support.kommo.com/docs/connect-whatsapp-business-to-kommo">Connect WhatsApp Business</a><small>Menghubungkan nomor baru/lama dan migrasi akun.</small></li>
+<li><a href="https://support.kommo.com/docs/whatsapp-business-pricing-rules">WhatsApp pricing rules</a><small>Cara Meta menagih pesan dan kapan pesan gratis.</small></li>
+<li><a href="https://support.kommo.com/docs/whatsapp-templates-overview">WhatsApp templates</a><small>Memulai percakapan, menghubungi ulang pelanggan; ada juga template Carousel, Flow, dan List.</small></li>
+<li><a href="https://support.kommo.com/docs/whatsapp-opt-in-out-overview">Opt-in / opt-out</a><small>Menghormati preferensi klien untuk pesan pemasaran.</small></li>
+<li><a href="https://support.kommo.com/docs/mba-overview">Meta Business Agent</a><small>Menjawab pertanyaan WhatsApp secara otomatis.</small></li>
+<li><a href="https://support.kommo.com/docs/connect-instagram-to-kommo">Instagram</a>, <a href="https://support.kommo.com/docs/facebook-overview">Facebook</a>, <a href="https://support.kommo.com/docs/connect-tiktok-to-kommo">TikTok</a><small>Pesan, komentar, dan iklan langsung ke CRM.</small></li>
+<li><a href="https://support.kommo.com/docs/connect-telegram-to-kommo">Telegram</a>, <a href="https://support.kommo.com/docs/connect-viber-to-kommo">Viber</a>, <a href="https://support.kommo.com/docs/connect-apple-messages-for-business-to-kommo">Apple Messages for Business</a></li>
+<li><a href="https://support.kommo.com/docs/troubleshoot-whatsapp-message-errors">Troubleshoot WhatsApp</a><small>Error pesan umum, katalog, dan menyambungkan ulang nomor.</small></li>
+</ul></details>
+
+<details><summary>Otomatisasi &amp; AI</summary><ul>
+<li><a href="https://support.kommo.com/docs/kommo-ai-overview">Kommo AI overview</a><small>Fitur AI untuk komunikasi bisnis; lihat juga <a href="https://support.kommo.com/docs/ai-agent-packages">batas AI &amp; kredit</a>.</small></li>
+<li><a href="https://support.kommo.com/docs/ai-rewriter">AI rewriter</a>, <a href="https://support.kommo.com/docs/ai-suggestions">AI suggestions</a>, <a href="https://support.kommo.com/docs/work-with-ai-suggestions">reply suggestions</a><small>Memperbaiki nada, kejelasan, dan panjang pesan; menyarankan balasan.</small></li>
+<li><a href="https://support.kommo.com/docs/conversation-summary">Conversation Summary</a> dan <a href="https://support.kommo.com/docs/task-suggestions">Task Suggestions</a><small>Ringkasan percakapan dan saran tugas dari chat.</small></li>
+<li><a href="https://support.kommo.com/docs/kommo-ai-agent">AI agent</a><small>Membalas pelanggan otomatis: kualifikasi lead, bantuan pelanggan, percakapan di luar jam kerja, booking. Ada mode uji sebelum diaktifkan.</small></li>
+<li><a href="https://support.kommo.com/docs/set-up-and-use-kommo-copilot">Kommo Copilot</a><small>Menganalisis lead, melengkapi data, dan menjawab pertanyaan tentang data akun (mode Analyze).</small></li>
+<li><a href="https://support.kommo.com/docs/salesbot-overview">Salesbot</a><small>Membuat bot, langkah, trigger, template, dan melacak performa.</small></li>
+<li><a href="https://support.kommo.com/docs/set-up-digital-pipeline-triggers">Digital pipeline triggers</a>, <a href="https://support.kommo.com/docs/send-emails-automatically">kirim email otomatis</a>, <a href="https://support.kommo.com/docs/manage-webhooks-in-kommo">webhook</a></li>
+</ul></details>
+
+<details><summary>Pemasaran, penangkapan lead &amp; iklan</summary><ul>
+<li><a href="https://support.kommo.com/docs/kommo-webforms-overview">Webforms</a><small>Formulir website yang langsung membuat lead di pipeline.</small></li>
+<li><a href="https://support.kommo.com/docs/create-and-install-a-website-chat-button">Website chat button</a><small>Tombol chat/live chat yang menghubungkan pengunjung ke WhatsApp dan messenger.</small></li>
+<li><a href="https://support.kommo.com/docs/track-website-visitors">Track website visitors</a>, <a href="https://support.kommo.com/docs/set-up-email-parsing">email parsing</a>, <a href="https://support.kommo.com/docs/scan-business-cards-with-kommos-card-scanner">pemindai kartu nama</a></li>
+<li><a href="https://support.kommo.com/docs/broadcasting-overview">Broadcasts</a><small>Mengirim pesan massal (WhatsApp, Instagram, dll.) sekarang atau terjadwal; patuhi <a href="https://support.kommo.com/docs/ensure-your-broadcasts-comply-with-whatsapp-guidelines">aturan WhatsApp</a>.</small></li>
+<li><a href="https://support.kommo.com/docs/segments-overview">Segments</a><small>Mengelompokkan lead untuk broadcast dan kampanye iklan.</small></li>
+<li><a href="https://support.kommo.com/docs/connect-facebook-ads-to-kommo">Facebook Ads</a>, <a href="https://support.kommo.com/docs/connect-tiktok-ads-manager-to-kommo-1">TikTok Ads</a>, <a href="https://support.kommo.com/docs/meta-conversions-api-capi-overview">Meta CAPI</a><small>Menghubungkan iklan, mengirim hasil CRM (lead berkualitas, pembelian) ke Meta.</small></li>
+<li><a href="https://support.kommo.com/docs/campaign-analytics-overview">Campaign analytics</a> dan <a href="https://support.kommo.com/docs/meta-ads-tracking-overview">Meta ads tracking</a><small>Mengukur performa pesan, lead, pendapatan, dan ROI kampanye.</small></li>
+</ul></details>
+
+<details><summary>Integrasi pihak ketiga</summary><ul>
+<li><strong>E-commerce:</strong> <a href="https://support.kommo.com/docs/connect-shopify-to-kommo">Shopify</a>, <a href="https://support.kommo.com/docs/connect-woocommerce-to-kommo">WooCommerce</a>, <a href="https://support.kommo.com/docs/connect-lazada-with-kommo">Lazada</a>, <a href="https://support.kommo.com/docs/connect-stripe-to-kommo">Stripe</a>, <a href="https://support.kommo.com/docs/connect-paypal-to-kommo">PayPal</a>, dll.</li>
+<li><strong>Pemasaran &amp; formulir:</strong> Google Ads, Typeform, JotForm, ActiveCampaign, RD Station, Yay! Forms, Lovable.</li>
+<li><strong>Otomatisasi:</strong> <a href="https://support.kommo.com/docs/google-sheets">Google Sheets</a>, <a href="https://support.kommo.com/docs/n8n-overview">n8n</a>, <a href="https://support.kommo.com/docs/use-make-formerly-integromat-with-kommo">Make</a>, <a href="https://support.kommo.com/docs/connect-zapier-to-kommo">Zapier</a>, Slack, Mailchimp, Dropbox, Master Metrics.</li>
+<li><strong>Kalender:</strong> <a href="https://support.kommo.com/docs/google-calendar-overview">Google Calendar</a>, Calendly, Cal.com.</li>
+<li><strong>Komunikasi &amp; telepon:</strong> Zoom, RingCentral, Twilio, HyperScript, GoTo Connect, Intercom, CloudTalk, dll.</li>
+<li><strong>Lead generation:</strong> LinkedIn (juga Lead Gen Forms) dan Zillow.</li>
+</ul></details>
+
+<details><summary>Aplikasi seluler &amp; program mitra</summary><ul>
+<li><a href="https://support.kommo.com/docs/app-overview">Kommo mobile overview</a><small>Mengelola lead, chat, dan tugas saat bepergian.</small></li>
+<li><a href="https://support.kommo.com/docs/install-app">Install di iOS / Android</a>, <a href="https://support.kommo.com/docs/manage-notifications-on-mobile-setup">notifikasi</a>, <a href="https://support.kommo.com/docs/kommo-mobile-app-faq">FAQ</a></li>
+<li><a href="https://support.kommo.com/docs/what-is-the-kommo-partner-program">Program mitra Kommo</a><small>Komisi 35-50%, manfaat eksklusif, dukungan klien.</small></li>
+<li><a href="https://support.kommo.com/docs/hire-a-certified-kommo-expert">Sewa ahli bersertifikat</a> dan <a href="https://support.kommo.com/docs/become-a-kommo-partner">jadi mitra</a><small>Portal Mitra, komisi, listing, Warm Leads, dan Kommo Academy.</small></li>
+</ul></details>
+
+</div>
+<p id="kosong" class="hide">Tidak ada topik yang cocok. Coba kata kunci lain.</p>
+</section>
+
+<section id="istilah">
+<h2>Kamus istilah</h2>
+<dl>
+<dt>CRM</dt><dd>Customer Relationship Management: sistem untuk mengelola hubungan dan data pelanggan.</dd>
+<dt>Lead</dt><dd>Calon transaksi atau peluang penjualan.</dd>
+<dt>Pipeline / Stage</dt><dd>Papan alur penjualan / satu langkah di dalamnya.</dd>
+<dt>Workspace</dt><dd>Ruang kerja (akun) Kommo milik bisnis Anda.</dd>
+<dt>Seat</dt><dd>Kursi lisensi untuk satu pengguna.</dd>
+<dt>Trigger</dt><dd>Pemicu otomatis, misalnya saat lead masuk tahap tertentu.</dd>
+<dt>Salesbot</dt><dd>Bot otomatisasi percakapan di Kommo.</dd>
+<dt>AI agent</dt><dd>Agen AI yang membalas pelanggan secara mandiri.</dd>
+<dt>Broadcast</dt><dd>Pesan massal ke banyak kontak.</dd>
+<dt>Segment</dt><dd>Kelompok lead yang disimpan sebagai target audiens.</dd>
+<dt>Opt-in / Opt-out</dt><dd>Persetujuan / penarikan persetujuan menerima pesan pemasaran.</dd>
+<dt>Webhook / API</dt><dd>Cara sistem lain bertukar data dengan Kommo secara otomatis.</dd>
+<dt>ROI</dt><dd>Return on Investment: seberapa besar hasil dibanding biaya.</dd>
+</dl>
+</section>
+
+</main>
+<footer><b class="brand">IPB Press</b> · Divisi Sales<br>Ringkasan tidak resmi dalam Bahasa Indonesia, berdasarkan dokumentasi Kommo per Desember 2026. Untuk detail terbaru, harga, dan batas paket, selalu rujuk <a href="https://support.kommo.com/docs">dokumentasi resmi</a>.</footer>
+
+<script>
+(function(){
+var q=document.getElementById('q'),ds=document.querySelectorAll('#list details'),k=document.getElementById('kosong');
+q.addEventListener('input',function(){
+var t=q.value.trim().toLowerCase(),shown=0;
+ds.forEach(function(d){
+var lis=d.querySelectorAll('li'),hit=0;
+lis.forEach(function(li){var m=!t||li.textContent.toLowerCase().indexOf(t)>-1;li.classList.toggle('hide',!m);if(m)hit++;});
+var titleHit=d.querySelector('summary').textContent.toLowerCase().indexOf(t)>-1;
+if(titleHit&&t){lis.forEach(function(li){li.classList.remove('hide')});hit=lis.length;}
+d.classList.toggle('hide',hit===0);
+d.open=!!t&&hit>0;
+if(hit)shown++;
+});
+k.classList.toggle('hide',shown>0);
+});
+})();
+</script>
+</body>
+</html>
