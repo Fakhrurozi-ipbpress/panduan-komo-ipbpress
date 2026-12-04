@@ -12,16 +12,17 @@
 <body>
 <header class="site"><div class="wrap bar">
 <a class="brand" href="index.html"><img src="assets/logo-white.png" alt="IPB Press – Panduan Kommo"></a>
-<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu">Menu</button>
+<button class="menu-btn" type="button" aria-expanded="false" aria-controls="menu" aria-label="Buka menu"><span class="bars"><i></i><i></i><i></i></span></button>
+<nav class="drop" id="menu" aria-label="Topik panduan" hidden><ul><li><a href="index.html">Beranda</a></li><li><a href="pipeline.html" aria-current="page">Pipeline</a></li><li><a href="kanal-pesan.html">Kanal pesan</a></li><li><a href="kontak-perusahaan.html">Kontak & lead</a></li><li><a href="produk-katalog.html">Produk & katalog</a></li><li><a href="tugas-otomatisasi.html">Tugas & otomatisasi</a></li><li><a href="laporan.html">Laporan</a></li><li><a href="tim-dan-paket.html">Tim & paket</a></li></ul></nav>
 </div></header>
-<div class="menu" id="menu" hidden><div class="wrap">
-<p class="menu-label">Topik panduan Kommo</p>
-<ul><li><a href="index.html"><span class="n">01</span><span><span class="t">Beranda</span><span class="d">Ringkasan alur kerja dan pintu masuk</span></span></a></li><li><a href="pipeline.html" aria-current="page"><span class="n">02</span><span><span class="t">Pipeline</span><span class="d">Papan penjualan dan tahap lead</span></span></a></li><li><a href="kanal-pesan.html"><span class="n">03</span><span><span class="t">Kanal pesan</span><span class="d">WhatsApp, chat, dan email</span></span></a></li><li><a href="kontak-perusahaan.html"><span class="n">04</span><span><span class="t">Kontak & lead</span><span class="d">Data pembeli, impor, dan duplikat</span></span></a></li><li><a href="produk-katalog.html"><span class="n">05</span><span><span class="t">Produk & katalog</span><span class="d">Judul buku, harga, dan katalog WhatsApp</span></span></a></li><li><a href="tugas-otomatisasi.html"><span class="n">06</span><span><span class="t">Tugas & otomatisasi</span><span class="d">Tugas, Salesbot, broadcast, dan AI</span></span></a></li><li><a href="laporan.html"><span class="n">07</span><span><span class="t">Laporan</span><span class="d">Dasbor, win-loss, dan performa tim</span></span></a></li><li><a href="tim-dan-paket.html"><span class="n">08</span><span><span class="t">Tim & paket</span><span class="d">Akses pengguna, keamanan, dan langganan</span></span></a></li></ul>
-</div></div>
-<div class="pagehero"><div class="wrap">
-<p class="kicker">Panduan Kommo · 1/8 · Pipeline</p>
+<div class="pagehero"><div class="wrap ph-grid">
+<div class="ph-text">
+<p class="kicker">Topik 2 dari 8 · Pipeline</p>
 <h1>Pipeline & Tahap Penjualan</h1>
 <p class="lead">Pipeline adalah papan visual yang menunjukkan posisi setiap lead di proses penjualan. Setiap tahap mewakili satu langkah, dan perpindahan tahap dapat memicu otomatisasi.</p>
+<nav class="stepper" aria-label="Pindah topik"><span class="stepper-label">Pindah topik</span><ol><li><a href="index.html" title="Beranda" aria-label="Beranda">1</a></li><li><a href="pipeline.html" title="Pipeline" aria-label="Pipeline" aria-current="page">2</a></li><li><a href="kanal-pesan.html" title="Kanal pesan" aria-label="Kanal pesan">3</a></li><li><a href="kontak-perusahaan.html" title="Kontak & lead" aria-label="Kontak & lead">4</a></li><li><a href="produk-katalog.html" title="Produk & katalog" aria-label="Produk & katalog">5</a></li><li><a href="tugas-otomatisasi.html" title="Tugas & otomatisasi" aria-label="Tugas & otomatisasi">6</a></li><li><a href="laporan.html" title="Laporan" aria-label="Laporan">7</a></li><li><a href="tim-dan-paket.html" title="Tim & paket" aria-label="Tim & paket">8</a></li></ol></nav>
+</div>
+<div class="ph-img"><img data-src="assets/page-pipeline" alt=""></div>
 </div></div>
 <main><div class="wrap">
 
@@ -63,8 +64,8 @@
 </ul>
 </section>
 
-<div class="pager"><a href="index.html">← Beranda</a><a href="kanal-pesan.html">Kanal pesan →</a></div>
-</div></main>
+
+<div class="pager"><a class="pg prev" href="index.html"><small>← Sebelumnya</small><span>Beranda</span></a><a class="pg next" href="kanal-pesan.html"><small>Berikutnya →</small><span>Kanal pesan</span></a></div></div></main>
 
 <footer><div class="wrap">
 <div class="foot-grid">
@@ -75,11 +76,19 @@
 <div class="legal">© IPB Press · Institut Pertanian Bogor. Logo dan nama merupakan identitas IPB Press.</div>
 </div></footer>
 <script>
-(function(){var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
-function set(open){b.setAttribute('aria-expanded',open);m.hidden=!open;b.textContent=open?'Tutup':'Menu';}
-b.addEventListener('click',function(){set(b.getAttribute('aria-expanded')!=='true');});
+(function(){
+var b=document.querySelector('.menu-btn'),m=document.getElementById('menu');
+function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?'Tutup menu':'Buka menu');m.hidden=!o;}
+b.addEventListener('click',function(e){e.stopPropagation();set(b.getAttribute('aria-expanded')!=='true');});
+document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus();}});
-m.addEventListener('click',function(e){if(e.target.closest('a'))set(false);});
+/* gambar: coba .jpg, .png, .webp, .jpeg; jika tidak ada, gambar dibuang dan ilustrasi bawaan dipakai */
+document.querySelectorAll('img[data-src]').forEach(function(img){
+var base=img.getAttribute('data-src'),ex=['jpg','png','webp','jpeg'],i=0;
+function next(){if(i>=ex.length){img.remove();return;}img.src=base+'.'+ex[i++];}
+img.onerror=next;
+img.onload=function(){img.classList.add('ok');img.parentNode.classList.add('has-img');};
+next();});
 })();
 </script>
 </body>
