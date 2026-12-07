@@ -24,7 +24,7 @@
 </div>
 <div class="hero-visual">
 <div class="books" aria-hidden="true"><div class="book a">Buku Ajar</div><div class="book b">Riset &amp; Jurnal</div><div class="book c">Panduan</div><div class="book d">Umum</div></div>
-<img data-src="assets/hero" alt="Koleksi buku dan merchandise IPB Press">
+<img data-priority data-src="assets/hero" alt="Koleksi buku dan merchandise IPB Press">
 </div>
 </div></div>
 <div class="wrap"><div class="stats">
@@ -98,13 +98,19 @@ function set(o){b.setAttribute('aria-expanded',o);b.setAttribute('aria-label',o?
 b.addEventListener('click',function(e){e.stopPropagation();set(b.getAttribute('aria-expanded')!=='true');});
 document.addEventListener('click',function(e){if(!m.hidden&&!m.contains(e.target))set(false);});
 document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!m.hidden){set(false);b.focus();}});
-/* gambar: coba .jpg, .png, .webp, .jpeg; jika tidak ada, gambar dibuang dan ilustrasi bawaan dipakai */
-document.querySelectorAll('img[data-src]').forEach(function(img){
-var base=img.getAttribute('data-src'),ex=['jpg','png','webp','jpeg'],i=0;
-function next(){if(i>=ex.length){img.remove();return;}img.src=base+'.'+ex[i++];}
-img.onerror=next;
-img.onload=function(){img.classList.add('ok');img.parentNode.classList.add('has-img');};
-next();});
+/* gambar: coba .jpg/.png/.webp/.jpeg bersamaan (paralel). Hero dimuat langsung; gambar lain dimuat saat mendekati layar */
+var EX=['jpg','png','webp','jpeg'];
+function loadImg(img){var base=img.getAttribute('data-src'),done=false,fail=0;
+EX.forEach(function(e){var t=new Image();
+if(img.hasAttribute('data-priority'))t.fetchPriority='high';
+t.onload=function(){if(done)return;done=true;img.decoding='async';img.src=t.src;img.classList.add('ok');img.parentNode.classList.add('has-img');};
+t.onerror=function(){fail++;if(fail===EX.length&&!done)img.remove();};
+t.src=base+'.'+e;});}
+var imgs=document.querySelectorAll('img[data-src]');
+if('IntersectionObserver' in window){
+var io=new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){io.unobserve(en.target);loadImg(en.target._img);}});},{rootMargin:'300px'});
+imgs.forEach(function(img){if(img.hasAttribute('data-priority')){loadImg(img);}else{img.parentNode._img=img;io.observe(img.parentNode);}});
+}else{imgs.forEach(loadImg);}
 })();
 </script>
 </body>
